@@ -6,6 +6,7 @@ import CelebrationScene from './components/CelebrationScene';
 import PlotTwistScene from './components/PlotTwistScene';
 import CompatibilityScene from './components/CompatibilityScene';
 import GiftScene from './components/GiftScene';
+import SecretUnlockedScene from './components/SecretUnlockedScene';
 import FinalScene from './components/FinalScene';
 import Notification from './components/Notification';
 import { sound } from './utils/sound';
@@ -207,7 +208,8 @@ export default function App() {
         {scene === 3 && <PlotTwistScene onNext={() => setScene(4)} />}
         {scene === 4 && <CompatibilityScene onNext={() => setScene(5)} />}
         {scene === 5 && <GiftScene onNext={() => setScene(6)} />}
-        {scene === 6 && <FinalScene onReplay={handleReplay} />}
+        {scene === 6 && <SecretUnlockedScene onNext={() => setScene(7)} onNotify={showNotification} />}
+        {scene === 7 && <FinalScene onReplay={handleReplay} />}
       </main>
 
       {/* Pop-up notifications */}
