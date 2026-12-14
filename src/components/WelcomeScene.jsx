@@ -14,7 +14,7 @@ export default function WelcomeScene({ onNext }) {
 
       <div className="badge-pill">
         <Sparkles size={14} />
-        <span>Special Delivery</span>
+        <span>Incoming Message</span>
       </div>
 
       {/* Cute animated envelope illustration */}
@@ -41,13 +41,13 @@ export default function WelcomeScene({ onNext }) {
         </svg>
       </div>
 
-      <h1 className="heading-display">Hellooo, crush! 👀</h1>
+      <h1 className="heading-display">Hey. Quick question. 👀</h1>
       <p className="subtitle">
-        May tatanong lang sana ako. Promise, saglit lang HAHAHA.
+        Wag ka mag-overthink. Saglit lang &apos;to.
       </p>
 
       <button type="button" className="btn btn-primary" onClick={handleStart}>
-        <span>Okay, ano yun?</span>
+        <span>Sige, ano yun?</span>
         <ArrowRight size={18} />
       </button>
     </div>

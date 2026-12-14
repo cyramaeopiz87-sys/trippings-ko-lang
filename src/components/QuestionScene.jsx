@@ -3,12 +3,12 @@ import { HelpCircle } from 'lucide-react';
 import { sound } from '../utils/sound';
 
 const FUNNY_MESSAGES = [
-  'Ayaw mo? Sure ka?',
-  'Wait, bakit ka nag-NO? 😭',
-  'HAHAHAHA hindi pwede!',
+  'Sure ka?',
+  'Bakit ayaw? 👀',
+  'Hindi pwede mag-NO.',
   'Nice try.',
-  'You cannot escape.',
-  'Pindutin mo na yung YES, wag ka na mahiya 👀',
+  'Locked in na yung YES.',
+  'Wag ka na magpanggap, pindutin mo na.',
 ];
 
 export default function QuestionScene({ onYes }) {
@@ -54,7 +54,7 @@ export default function QuestionScene({ onYes }) {
 
       <div className="badge-pill lavender">
         <HelpCircle size={14} />
-        <span>Important Question</span>
+        <span>Real Talk</span>
       </div>
 
       <p
@@ -65,11 +65,11 @@ export default function QuestionScene({ onYes }) {
           marginBottom: 8,
         }}
       >
-        Can I ask you something?
+        Be honest lang...
       </p>
 
       <h2 className="heading-display" style={{ marginBottom: 18 }}>
-        Do you like me? 👉👈
+        Do you like me?
       </h2>
 
       <div

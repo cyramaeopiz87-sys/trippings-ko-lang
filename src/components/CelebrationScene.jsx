@@ -84,23 +84,23 @@ export default function CelebrationScene({ onNext }) {
 
         <div className="badge-pill pink">
           <PartyPopper size={14} />
-          <span>Confession Unlocked</span>
+          <span>Caught in 4K</span>
         </div>
 
         <div className="animate-pulse-soft" style={{ fontSize: '3rem', marginBottom: 12 }}>
-          🥳💗✨
+          😎📸✨
         </div>
 
         <h2 className="heading-display">
-          IKAW HA!!! CRUSH MO PALA AKO HAHAHAHAHA 😭💗
+          SABI NA EH. CRUSH MO PALA AKO HAHAHA 👀
         </h2>
 
         <p className="subtitle">
-          Aamin ka rin pala eh. Akala ko secret lang natin.
+          Okay, relax. Secret lang natin &apos;to.
         </p>
 
         <button type="button" className="btn btn-primary" onClick={handleNext}>
-          <span>Wait, may sasabihin pa ako...</span>
+          <span>Wait... may isa pa.</span>
           <ArrowRight size={18} />
         </button>
       </div>

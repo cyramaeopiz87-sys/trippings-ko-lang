@@ -34,9 +34,9 @@ export default function PlotTwistScene({ onNext }) {
           </div>
 
           <h2 className="heading-display" style={{ letterSpacing: '0.04em' }}>
-            WAIT LANG...
+            WAIT.
           </h2>
-          <p className="subtitle">May important announcement ako.</p>
+          <p className="subtitle">May kailangan kang malaman.</p>
 
           <div
             style={{
@@ -65,10 +65,10 @@ export default function PlotTwistScene({ onNext }) {
         <div className="animate-pop">
           <div style={{ fontSize: '3rem', marginBottom: 12 }}>😭💀✌️</div>
           <h2 className="heading-display">
-            DE JOKE LANG HAHAHAHAHA 😭
+            DE JOKE LANG HAHAHAHA 😭
           </h2>
           <p className="subtitle" style={{ fontWeight: 700 }}>
-            BORED LANG TALAGA AKO. WALA LANG AKONG MAGAWA.
+            Bored lang ako. Walang personalan.
           </p>
 
           <button type="button" className="btn btn-light" onClick={handleNext}>
