@@ -24,7 +24,7 @@ export default function CompatibilityScene({ onNext }) {
         }
         return prev + 4;
       });
-    }, 95);
+    }, 150);
     return () => clearInterval(interval);
   }, []);
 

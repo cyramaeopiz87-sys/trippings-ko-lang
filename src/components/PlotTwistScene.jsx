@@ -9,7 +9,7 @@ export default function PlotTwistScene({ onNext }) {
     const timer = setTimeout(() => {
       setRevealed(true);
       sound.playReveal();
-    }, 2300);
+    }, 3800);
     return () => clearTimeout(timer);
   }, []);
 

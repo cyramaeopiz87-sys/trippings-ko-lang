@@ -12,7 +12,7 @@ export default function GiftScene({ onNext }) {
     setTimeout(() => {
       sound.playReveal();
       setStage('revealed');
-    }, 1500);
+    }, 2400);
   };
 
   const handleNext = () => {
